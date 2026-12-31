@@ -7,12 +7,11 @@
     "test:worker": "vitest run worker/tests",
     "deploy:worker": "wrangler deploy --config worker/wrangler.toml"
   },
-  "dependencies": {},
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250229.0",
     "@types/node": "^20",
     "typescript": "^5",
     "vitest": "^2.1.8",
-    "wrangler": "^3.112.0"
+    "wrangler": "^4.98.0"
   }
 }
